@@ -8,11 +8,17 @@
     <image:image>
       <image:loc>https://xiolaet.com/assets/images/lireva.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://xiolaet.com/assets/images/kevani.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://xiolaet.com/releases/</loc>
     <image:image>
       <image:loc>https://xiolaet.com/assets/images/lireva.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://xiolaet.com/assets/images/kevani.jpg</image:loc>
     </image:image>
   </url>
   <url>
@@ -34,5 +40,11 @@
       <video:duration>194</video:duration>
       <video:publication_date>2026-11-13T08:00:01-08:00</video:publication_date>
     </video:video>
+  </url>
+  <url>
+    <loc>https://xiolaet.com/releases/kevani/</loc>
+    <image:image>
+      <image:loc>https://xiolaet.com/assets/images/kevani.jpg</image:loc>
+    </image:image>
   </url>
 </urlset>
