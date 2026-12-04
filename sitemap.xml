@@ -46,5 +46,13 @@
     <image:image>
       <image:loc>https://xiolaet.com/assets/images/kevani.jpg</image:loc>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/kfWgU1_ZJmI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Xiolaet — Keváni | Official Music Visualizer</video:title>
+      <video:description>The official Keváni music visualizer by Xiolaet. A bold dance-pop sound about independence.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/kfWgU1_ZJmI</video:player_loc>
+      <video:duration>160</video:duration>
+      <video:publication_date>2026-12-04T03:40:02-08:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>
